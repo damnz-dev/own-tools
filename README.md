@@ -15,7 +15,7 @@ Personal arsenal of open-source security, reconnaissance, and automation tools b
 
 ### `$ ls -t tools/`
 
-| # | Tool | Category | Stack | CI | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Link&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
+| # | Tool | Category | Stack | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;CI&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Link&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 |:-:|:-----|:--------:|:-----:|:--:|:----:|
 | `01` | **scope-radar**<br><sub>Deterministic HackerOne scope &amp; bounty signal ranker across 5 security auditor profiles (Web, Mobile, IoT, Web3)</sub> | <img src="https://img.shields.io/badge/Recon-a855f7?style=flat-square&labelColor=0d0620" alt="Recon"/> | `nodejs` `cli` `hackerone` `puppeteer-core` | <a href="https://github.com/damnz-dev/scope-radar/actions/workflows/test.yml"><img src="https://github.com/damnz-dev/scope-radar/actions/workflows/test.yml/badge.svg" alt="CI"/></a> | <a href="https://github.com/damnz-dev/scope-radar"><img src="./assets/open.svg" alt="Open scope-radar" width="86" height="26"/></a> |
 
